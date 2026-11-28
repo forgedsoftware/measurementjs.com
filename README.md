@@ -1,4 +1,4 @@
-[![Netlify Status](https://api.netlify.com/api/v1/badges/8df76ba4-8629-404c-a52d-2e5e8db191bc/deploy-status)](https://app.netlify.com/sites/measurementjs/deploys)
+> **This project is archived and no longer maintained.** For unit conversion today, see [mathjs](https://mathjs.org/docs/datatypes/units.html) (JavaScript) or [UnitsNet](https://github.com/angularsen/UnitsNet) (.NET).
 
 # measurementjs.com
 Site for everything related to measurementjs
